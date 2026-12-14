@@ -1,0 +1,11 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Дані кожної родини лежать у families/{код}/...
+    // Хто знає довгий випадковий код (посилання), той може читати й змінювати лише ці дані.
+    match /families/{code}/{col}/{id} {
+      allow read, write: if code.size() >= 16
+        && col in ['fridge', 'shop', 'products', 'recipes'];
+    }
+  }
+}
