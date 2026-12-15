@@ -3,8 +3,8 @@
   "short_name": "Холодильник",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#f2f5f3",
-  "theme_color": "#d23f2c",
+  "background_color": "#EFEBE3",
+  "theme_color": "#EFEBE3",
   "icons": [
     {"src": "icon.svg", "sizes": "any", "type": "image/svg+xml"},
     {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
