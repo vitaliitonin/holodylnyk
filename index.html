@@ -29,7 +29,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.45 Manrope,s
 button,input,select,textarea{font:inherit;color:inherit}
 button{cursor:pointer;-webkit-user-select:none;user-select:none}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-svg.i{width:24px;height:24px;flex:none;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+svg.i{width:24px;height:24px;flex:none;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .wrap,main{max-width:560px;margin:0 auto;padding:0 20px}
 header{padding:calc(16px + env(safe-area-inset-top)) 0 4px}
 .hd{display:flex;align-items:center;gap:10px}
@@ -196,7 +196,7 @@ body.stk #toast{bottom:calc(196px + env(safe-area-inset-bottom))}
 <header><div class="wrap">
   <div class="hd"><h1 id="ttl">Холодильник</h1>
     <span class="dot" id="dot" role="img" aria-label="Підключення…" title="Підключення…"></span>
-    <button class="hb" id="famb" data-act="fam" aria-label="Родина: поділитися" hidden><svg class="i" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.6-3 2.8-4.8 5.5-4.8s4.9 1.8 5.5 4.8"/><circle cx="16.5" cy="9" r="2.6"/><path d="M15.5 14.4c2.4-.3 4.4 1.2 5 4.1"/></svg></button>
+    <button class="hb" id="famb" data-act="fam" aria-label="Родина: поділитися" hidden><svg class="i" viewBox="0 0 24 24"><path d="M15.5 11C15.5 9.067 13.933 7.5 12 7.5C10.067 7.5 8.5 9.067 8.5 11C8.5 12.933 10.067 14.5 12 14.5C13.933 14.5 15.5 12.933 15.5 11Z"/><path d="M15.483 11.3499C15.805 11.4475 16.1465 11.5 16.5003 11.5C18.4333 11.5 20.0003 9.933 20.0003 8C20.0003 6.067 18.4333 4.5 16.5003 4.5C14.6854 4.5 13.1931 5.8814 13.0176 7.65013"/><path d="M10.9827 7.65013C10.8072 5.8814 9.31492 4.5 7.5 4.5C5.567 4.5 4 6.067 4 8C4 9.933 5.567 11.5 7.5 11.5C7.85381 11.5 8.19535 11.4475 8.51727 11.3499"/><path d="M22 16.5C22 13.7386 19.5376 11.5 16.5 11.5"/><path d="M17.5 19.5C17.5 16.7386 15.0376 14.5 12 14.5C8.96243 14.5 6.5 16.7386 6.5 19.5"/><path d="M7.5 11.5C4.46243 11.5 2 13.7386 2 16.5"/></svg></button>
   </div>
   <div class="banner" id="banner" hidden></div>
 </div></header>
@@ -215,15 +215,15 @@ body.stk #toast{bottom:calc(196px + env(safe-area-inset-bottom))}
 </main>
 <div class="stick" id="sact" hidden><div class="wrap"></div></div>
 
-<div id="sheet" hidden><div class="shbg" data-act="close"></div><div class="sh" role="dialog" aria-modal="true"><button class="x" data-act="close" aria-label="Закрити"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button><div id="shc"></div></div></div>
+<div id="sheet" hidden><div class="shbg" data-act="close"></div><div class="sh" role="dialog" aria-modal="true"><button class="x" data-act="close" aria-label="Закрити"><svg class="i" viewBox="0 0 24 24"><path d="M18 6L6.00081 17.9992M17.9992 18L6 6.00085"/></svg></button><div id="shc"></div></div></div>
 <div id="toast" hidden role="status" aria-live="polite"></div>
 
 <nav aria-label="Розділи">
-  <button data-go="fridge" aria-label="Холодильник"><svg class="i" viewBox="0 0 24 24"><rect x="5" y="2.5" width="14" height="19" rx="3"/><path d="M5 10h14M9 5.5v2M9 13v3"/></svg></button>
-  <button data-go="recipes" aria-label="Рецепти"><svg class="i" viewBox="0 0 24 24"><path d="M12 6.5C10.3 5 7.6 4.5 4 4.8v13.4c3.6-.3 6.3.2 8 1.8 1.7-1.6 4.4-2.1 8-1.8V4.8c-3.6-.3-6.3.2-8 1.7zM12 6.5V20"/></svg></button>
-  <button data-go="shop" aria-label="Покупки"><svg class="i" viewBox="0 0 24 24"><path d="M3 4h2l2.4 10.5h10.8L20.5 7H6"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/></svg><span class="bd" id="sbd" hidden></span></button>
+  <button data-go="fridge" aria-label="Холодильник"><svg class="i" viewBox="0 0 24 24"><path d="M4 10L4 14C4 17.7712 4 19.6569 5.17157 20.8284C6.34315 22 8.22876 22 12 22C15.7712 22 17.6569 22 18.8284 20.8284C20 19.6569 20 17.7712 20 14V10C20 6.22876 20 4.34315 18.8284 3.17157C17.6569 2 15.7712 2 12 2C8.22876 2 6.34315 2 5.17157 3.17157C4 4.34315 4 6.22876 4 10Z"/><path d="M4 10H20"/><path d="M8 6H8.00898" stroke-width="2"/><path d="M8 17L8 14"/></svg></button>
+  <button data-go="recipes" aria-label="Рецепти"><svg class="i" viewBox="0 0 24 24"><path d="M12 5.5C10.1685 3.88709 7.79379 2.99657 5.33333 3.00001C5.14858 3.00001 4.965 3.00491 4.78272 3.0146C3.65923 3.07432 3.09748 3.10418 2.54874 3.68286C2 4.26154 2 4.97543 2 6.40322V15.6629C2 16.8941 2 17.5097 2.22086 17.8547C2.35346 18.0619 2.4381 18.1466 2.64526 18.2792C2.99032 18.5 3.77132 18.5 5.33333 18.5C7.79379 18.4966 10.1685 19.3871 12 21V5.5Z"/><path d="M12 5.5C13.8315 3.88709 16.2062 2.99657 18.6667 3.00001C18.8514 3.00001 19.035 3.00491 19.2173 3.0146C20.3408 3.07432 20.9025 3.10418 21.4513 3.68286C22 4.26154 22 4.97543 22 6.40322V15.6629C22 16.8941 22 17.5097 21.7791 17.8547C21.6465 18.0619 21.5619 18.1466 21.3547 18.2792C21.0097 18.5 20.2287 18.5 18.6667 18.5C16.2062 18.4966 13.8315 19.3871 12 21V5.5Z"/></svg></button>
+  <button data-go="shop" aria-label="Покупки"><svg class="i" viewBox="0 0 24 24"><path d="M10.5 20.25C10.5 20.6642 10.1642 21 9.75 21C9.33579 21 9 20.6642 9 20.25C9 19.8358 9.33579 19.5 9.75 19.5C10.1642 19.5 10.5 19.8358 10.5 20.25Z"/><path d="M19 20.25C19 20.6642 18.6642 21 18.25 21C17.8358 21 17.5 20.6642 17.5 20.25C17.5 19.8358 17.8358 19.5 18.25 19.5C18.6642 19.5 19 19.8358 19 20.25Z"/><path d="M2 3H2.20664C3.53124 3 4.19354 3 4.6255 3.40221C5.05746 3.80441 5.10464 4.46503 5.19902 5.78626L5.45035 9.30496C5.5924 11.2936 5.66342 12.2879 5.96476 13.0961C6.62531 14.8677 8.08229 16.2244 9.89648 16.757C10.7241 17 11.7267 17 13.7317 17C15.8373 17 16.89 17 17.7417 16.7416C19.6593 16.1599 21.1599 14.6593 21.7416 12.7417C22 11.89 22 10.8433 22 8.75C22 8.05222 22 7.70333 21.9139 7.41943C21.72 6.78023 21.2198 6.28002 20.5806 6.08612C20.2967 6 19.9478 6 19.25 6H5.5"/><path d="M16 10V13M11 10V13"/></svg><span class="bd" id="sbd" hidden></span></button>
 </nav>
-<button class="fab" data-act="add" aria-label="Додати в покупки"><svg class="i" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+<button class="fab" data-act="add" aria-label="Додати в покупки"><svg class="i" viewBox="0 0 24 24"><path d="M12 4V20M20 12H4"/></svg></button>
 
 <script>
 {
@@ -431,15 +431,15 @@ async function connect(cfg){
 
 /* ---------- іконки й емодзі ---------- */
 const IC={
-  x:'<svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>',
-  plus:'<svg class="i" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>',
+  x:'<svg class="i" viewBox="0 0 24 24"><path d="M18 6L6.00081 17.9992M17.9992 18L6 6.00085"/></svg>',
+  plus:'<svg class="i" viewBox="0 0 24 24"><path d="M12 5.00006V19.002"/><path d="M19.002 12.002L4.99998 12.002"/></svg>',
   check:'<svg class="i" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
-  fire:'<svg class="i" viewBox="0 0 24 24"><path d="M12 21c-3.9 0-7-2.8-7-6.6 0-3.3 2.4-5.5 4-7.4.4 1.9 1.4 3 2.6 3.6C11.4 7.4 13 4.6 15.5 3c-.3 2.6.8 4.6 2.2 6.4 1.3 1.6 2.3 3.2 2.3 5.1 0 3.7-3.4 6.5-8 6.5z"/></svg>',
-  clock:'<svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>',
-  search:'<svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4-4"/></svg>',
-  fridge:'<svg class="i" viewBox="0 0 24 24"><rect x="5" y="2.5" width="14" height="19" rx="3"/><path d="M5 10h14M9 5.5v2M9 13v3"/></svg>',
-  cart:'<svg class="i" viewBox="0 0 24 24"><path d="M3 4h2l2.4 10.5h10.8L20.5 7H6"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/></svg>',
-  arrow:'<svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'
+  fire:'<svg class="i" viewBox="0 0 24 24"><path d="M10.9227 2C19.2338 7 26.0783 19 13.8561 22C16.5 19 19 14.5 12.8783 10C13.6604 12.4 12.8148 14.5 12 15.5C11.5 13 9.47778 12.5 8.5 12C9 14 8 15 7.5 16C6.04958 18.9008 8.1524 21 8.96719 22C3.5895 20 1.66121 14.6339 5.54497 10C8.47838 6.5 9.9453 5.5 10.9227 2Z"/></svg>',
+  clock:'<svg class="i" viewBox="0 0 24 24"><path d="M2.5 12C2.5 7.52166 2.5 5.28249 3.89124 3.89124C5.28249 2.5 7.52166 2.5 12 2.5C16.4783 2.5 18.7175 2.5 20.1088 3.89124C21.5 5.28249 21.5 7.52166 21.5 12C21.5 16.4783 21.5 18.7175 20.1088 20.1088C18.7175 21.5 16.4783 21.5 12 21.5C7.52166 21.5 5.28249 21.5 3.89124 20.1088C2.5 18.7175 2.5 16.4783 2.5 12Z"/><path d="M12.0078 10.5083C11.1794 10.5083 10.5078 11.1799 10.5078 12.0083C10.5078 12.8367 11.1794 13.5083 12.0078 13.5083C12.8362 13.5083 13.5078 12.8367 13.5078 12.0083C13.5078 11.1799 12.8362 10.5083 12.0078 10.5083ZM12.0078 10.5083V6.99915M15.0147 15.0199L13.0661 13.0713"/></svg>',
+  search:'<svg class="i" viewBox="0 0 24 24"><path d="M17 17L21 21"/><path d="M19 11C19 6.58172 15.4183 3 11 3C6.58172 3 3 6.58172 3 11C3 15.4183 6.58172 19 11 19C15.4183 19 19 15.4183 19 11Z"/></svg>',
+  fridge:'<svg class="i" viewBox="0 0 24 24"><path d="M4 10L4 14C4 17.7712 4 19.6569 5.17157 20.8284C6.34315 22 8.22876 22 12 22C15.7712 22 17.6569 22 18.8284 20.8284C20 19.6569 20 17.7712 20 14V10C20 6.22876 20 4.34315 18.8284 3.17157C17.6569 2 15.7712 2 12 2C8.22876 2 6.34315 2 5.17157 3.17157C4 4.34315 4 6.22876 4 10Z"/><path d="M4 10H20"/><path d="M8 6H8.00898" stroke-width="2"/><path d="M8 17L8 14"/></svg>',
+  cart:'<svg class="i" viewBox="0 0 24 24"><path d="M10.5 20.25C10.5 20.6642 10.1642 21 9.75 21C9.33579 21 9 20.6642 9 20.25C9 19.8358 9.33579 19.5 9.75 19.5C10.1642 19.5 10.5 19.8358 10.5 20.25Z"/><path d="M19 20.25C19 20.6642 18.6642 21 18.25 21C17.8358 21 17.5 20.6642 17.5 20.25C17.5 19.8358 17.8358 19.5 18.25 19.5C18.6642 19.5 19 19.8358 19 20.25Z"/><path d="M2 3H2.20664C3.53124 3 4.19354 3 4.6255 3.40221C5.05746 3.80441 5.10464 4.46503 5.19902 5.78626L5.45035 9.30496C5.5924 11.2936 5.66342 12.2879 5.96476 13.0961C6.62531 14.8677 8.08229 16.2244 9.89648 16.757C10.7241 17 11.7267 17 13.7317 17C15.8373 17 16.89 17 17.7417 16.7416C19.6593 16.1599 21.1599 14.6593 21.7416 12.7417C22 11.89 22 10.8433 22 8.75C22 8.05222 22 7.70333 21.9139 7.41943C21.72 6.78023 21.2198 6.28002 20.5806 6.08612C20.2967 6 19.9478 6 19.25 6H5.5"/><path d="M16 10V13M11 10V13"/></svg>',
+  arrow:'<svg class="i" viewBox="0 0 24 24"><path d="M18.5 12L4.99997 12"/><path d="M13 18C13 18 19 13.5811 19 12C19 10.4188 13 6 13 6"/></svg>'
 };
 const EMO={potato:"🥔",carrot:"🥕",onion:"🧅",garlic:"🧄",beet:"🥬",cabbage:"🥬",tomato:"🍅",cucumber:"🥒",pepper:"🫑",zucchini:"🥒",eggplant:"🍆",broccoli:"🥦",
   cauli:"🥦",spinach:"🥬",greenonion:"🌱",dill:"🌿",parsley:"🌿",lettuce:"🥬",mushroom:"🍄",pumpkin:"🎃",peas:"🫛",corn:"🌽",celery:"🥬",radish:"🥬",pickles:"🥒",
